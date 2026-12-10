@@ -17,9 +17,6 @@ use PHPUnit\Framework\TestCase;
 use SerendipityHQ\Component\ArrayWriter\ArrayWriter;
 use Symfony\Component\PropertyAccess\Exception\AccessException;
 
-/**
- * Class ArrayWriterTest.
- */
 final class ArrayWriterTest extends TestCase
 {
     private ArrayWriter $resource;
